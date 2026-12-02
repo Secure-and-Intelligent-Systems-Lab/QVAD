@@ -12,6 +12,19 @@ venv/
 .agents/
 .codex/
 .aws/
+.ssh/
+.netrc
+.pypirc
+id_rsa
+id_ed25519
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+secrets/
+secrets.*
 
 # Local data, checkpoints, and generated results are not part of the source release.
 results/
