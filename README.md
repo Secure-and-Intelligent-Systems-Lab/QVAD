@@ -1,5 +1,9 @@
 # QVAD
 
+**Accepted for publication in Transactions on Machine Learning Research (TMLR).**
+
+[Paper on OpenReview](https://openreview.net/forum?id=Nj1XTJ247m)
+
 QVAD uses a vision-language model (VLM) to describe video frames and a language model (LLM) to assess anomalies. When confidence is low, the LLM asks a follow-up question, the VLM answers it, and the LLM updates its assessment. The default models are **Qwen3-VL-4B-Instruct** and **Qwen3-4B**.
 
 The entry point is `run.py`. Inputs can be videos, pre-cut clips, extracted frames, or individual images.
