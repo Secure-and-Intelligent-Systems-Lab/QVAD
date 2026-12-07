@@ -112,4 +112,15 @@ Run the automated tests without downloading models:
 python -m unittest discover -s tests -v
 ```
 
+## Cite
+
+@misc{bekit2026qvadquestioncentricagenticframework,
+      title={QVAD: A Question-Centric Agentic Framework for Efficient and Training-Free Video Anomaly Detection}, 
+      author={Lokman Bekit and Hamza Karim and Nghia T Nguyen and Yasin Yilmaz},
+      year={2026},
+      eprint={2604.03040},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2604.03040}, 
+}
 Tests cover video and image decoding, input layouts, frame selection, and the reasoning loop with scripted responses. They require only `numpy`, `opencv-python-headless`, and `Pillow`. Local datasets, checkpoints, and run results are excluded from Git.
