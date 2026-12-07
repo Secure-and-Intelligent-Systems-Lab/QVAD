@@ -111,6 +111,8 @@ Run the automated tests without downloading models:
 ```bash
 python -m unittest discover -s tests -v
 ```
+Tests cover video and image decoding, input layouts, frame selection, and the reasoning loop with scripted responses. They require only `numpy`, `opencv-python-headless`, and `Pillow`. Local datasets, checkpoints, and run results are excluded from Git.
+
 
 ## Cite
 
@@ -123,4 +125,3 @@ python -m unittest discover -s tests -v
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2604.03040}, 
 }
-Tests cover video and image decoding, input layouts, frame selection, and the reasoning loop with scripted responses. They require only `numpy`, `opencv-python-headless`, and `Pillow`. Local datasets, checkpoints, and run results are excluded from Git.
